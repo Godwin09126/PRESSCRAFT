@@ -1,0 +1,528 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #f4f6fa;
+    color: #172033;
+}
+
+/* NAVBAR */
+
+.navbar {
+    min-height: 75px;
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #14264b;
+}
+
+.logo span {
+    color: #3674e8;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.new-btn {
+    background: #14264b;
+    color: #fff;
+    border: 0;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    padding: 40px 5%;
+}
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #7b8495;
+    font-size: 14px;
+}
+
+/* WORKSPACE */
+
+.workspace {
+    display: grid;
+    grid-template-columns: 390px minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+/* EDITOR */
+
+.editor,
+.preview-section {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    min-width: 0;
+}
+
+.editor h2,
+.preview-header h2 {
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.description {
+    color: #8992a3;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 17px 0 8px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce1e9;
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    background: #fff;
+    color: #172033;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #3674e8;
+}
+
+textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* IMAGE POSITION CONTROLS */
+
+.help-text {
+    color: #7b8495;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+.image-placement-controls {
+    display: grid;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.empty-controls {
+    color: #8992a3;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    padding: 13px;
+    border-radius: 7px;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.image-placement-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 13px;
+    border-radius: 8px;
+}
+
+.image-file-name {
+    color: #14264b;
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+    margin-bottom: 8px;
+}
+
+.image-placement-card label {
+    margin: 10px 0 6px;
+    font-size: 11px;
+}
+
+.image-placement-card select {
+    padding: 10px;
+}
+
+.conditional-image-setting[hidden] {
+    display: none;
+}
+
+/* GENERATE BUTTON */
+
+.generate-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #2463d5;
+    color: #fff;
+    border: 0;
+    border-radius: 7px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.generate-btn:hover {
+    background: #174cae;
+}
+
+/* PREVIEW */
+
+.preview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.preview-header p {
+    color: #8992a3;
+    font-size: 12px;
+}
+
+.preview-status {
+    background: #e8f8ef;
+    color: #16934e;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* NEWSPAPER */
+
+.newspaper {
+    width: 100%;
+    max-width: 850px;
+    min-height: 1100px;
+    margin: auto;
+    background: #fffdf7;
+    color: #171717;
+    padding: 35px;
+    border: 1px solid #d5d0c5;
+    font-family: Georgia, serif;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.paper-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 3px solid #171717;
+    border-bottom: 1px solid #171717;
+    padding: 10px 0;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* NEWSPAPER NAME */
+
+#previewName {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 6vw, 75px);
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin: 20px 0;
+    text-transform: uppercase;
+    line-height: 1;
+    color: #172b4d;
+}
+
+/* HEADLINE */
+
+.headline-box {
+    background: transparent;
+    color: #111;
+    padding: 15px 0;
+    text-align: left;
+    border-top: 3px solid #171717;
+    border-bottom: 1px solid #171717;
+}
+
+.headline-box h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.15;
+}
+
+/* SUBHEADLINE */
+
+#previewSubheadline {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #444;
+    margin: 12px 0 18px;
+    line-height: 1.5;
+}
+
+/* IMAGE POSITIONS */
+
+.image-slot {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 12px 0 16px;
+}
+
+.newspaper-image {
+    display: block;
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    margin: 10px 0 14px;
+    break-inside: avoid;
+}
+
+.article-image-left,
+.article-image-right {
+    width: 46%;
+    max-height: 190px;
+    object-fit: cover;
+    margin-top: 4px;
+    margin-bottom: 10px;
+}
+
+.article-image-left {
+    float: left;
+    margin-right: 12px;
+}
+
+.article-image-right {
+    float: right;
+    margin-left: 12px;
+}
+
+.article-image-centered {
+    width: 100%;
+    max-height: 240px;
+    margin: 12px 0;
+    break-inside: avoid;
+}
+
+/* ARTICLE COLUMNS */
+
+.article-columns {
+    column-count: 3;
+    column-gap: 22px;
+    column-rule: 1px solid #bbb;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    line-height: 1.65;
+    text-align: justify;
+    color: #222;
+}
+
+.article-columns p {
+    margin-bottom: 13px;
+    break-inside: avoid;
+}
+
+/* FOOTER */
+
+.paper-footer {
+    border-top: 2px solid #171717;
+    margin-top: 30px;
+    padding-top: 12px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #555;
+    clear: both;
+}
+
+/* DOWNLOAD BUTTONS */
+
+.download-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.download-buttons button {
+    flex: 1;
+    padding: 14px;
+    border: 0;
+    border-radius: 7px;
+    background: #14264b;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.download-buttons button:hover {
+    background: #2463d5;
+}
+
+/* TEMPLATES */
+
+.newspaper.modern {
+    font-family: Arial, sans-serif;
+}
+
+.newspaper.modern #previewName {
+    color: #2463d5;
+}
+
+.newspaper.bold {
+    border-top: 10px solid #111;
+}
+
+.newspaper.bold #previewName {
+    color: #111;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .newspaper {
+        min-height: 700px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px 12px;
+    }
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .nav-right span {
+        display: none;
+    }
+
+    .editor,
+    .preview-section {
+        padding: 16px;
+    }
+
+    .newspaper {
+        padding: 15px;
+    }
+
+    .paper-top {
+        font-size: 7px;
+    }
+
+    .article-columns {
+        column-count: 1;
+    }
+
+    .download-buttons {
+        flex-direction: column;
+    }
+
+    .image-slot {
+        grid-template-columns: 1fr;
+    }
+
+}/* CENTER NEWSPAPER HEADLINES */
+
+#previewName {
+    text-align: center;
+}
+
+#previewHeadline {
+    text-align: center;
+    width: 100%;
+}
+
+#previewSubheadline {
+    text-align: center;
+    width: 100%;
+}
+
+#previewAuthor,
+#previewCategory,
+#previewDate {
+    text-align: center;
+}
+
+/* CENTER ARTICLE WRITE-UP */
+
+#previewArticle {
+    text-align: center;
+}
+
+#previewArticle p {
+    text-align: center;
+}
+
+/* CENTER NEWSPAPER IMAGES */
+
+.image-slot {
+    text-align: center;
+}
+
+.newspaper-image {
+    display: block;
+    margin: 15px auto;
+    max-width: 100%;
+    height: auto;
+}

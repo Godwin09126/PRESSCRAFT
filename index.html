@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRESSCRAFT | Newspaper Designer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">PRESS<span>CRAFT</span></div>
+
+    <div class="nav-right">
+        <span>Newspaper Studio</span>
+        <button class="new-btn">New Project</button>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div>
+            <h1>Newspaper Studio</h1>
+            <p>Transform ordinary articles into professional newspapers.</p>
+        </div>
+    </section>
+
+    <div class="workspace">
+
+        <section class="editor">
+
+            <h2>Article Editor</h2>
+            <p class="description">Enter your article information below.</p>
+
+            <label>Newspaper Name</label>
+            <input type="text" id="newspaperName" placeholder="e.g. NAVY ARENA">
+
+            <label>Article Headline</label>
+            <input type="text" id="headline" placeholder="Enter your headline">
+
+            <label>Headline Position</label>
+            <select id="headlinePosition">
+                <option value="before-subheadline">Before subheadline</option>
+                <option value="after-subheadline">After subheadline</option>
+            </select>
+
+            <label>Subheadline</label>
+            <input type="text" id="subheadline" placeholder="Enter a short description">
+
+            <div class="form-row">
+                <div>
+                    <label>Author</label>
+                    <input type="text" id="author" placeholder="Author's name">
+                </div>
+
+                <div>
+                    <label>Category</label>
+                    <select id="category">
+                        <option>General News</option>
+                        <option>Sports</option>
+                        <option>Entertainment</option>
+                        <option>Politics</option>
+                        <option>Education</option>
+                        <option>Technology</option>
+                        <option>Business</option>
+                    </select>
+                </div>
+            </div>
+
+            <label>Publication Date</label>
+            <input type="date" id="date">
+
+            <label>Article Content</label>
+            <textarea id="article" rows="12" placeholder="Separate paragraphs with a blank line..."></textarea>
+
+            <label>Article Position</label>
+            <select id="articlePosition">
+                <option value="after-headings">Below headline and subheadline</option>
+                <option value="before-headline">Before headline</option>
+            </select>
+
+            <label>Upload Article Images</label>
+            <input type="file" id="images" accept="image/*" multiple>
+
+            <p class="help-text">
+                Choose where each uploaded picture should appear.
+            </p>
+
+            <div id="imagePlacementControls" class="image-placement-controls">
+                <p class="empty-controls">
+                    Image placement options will appear here after uploading pictures.
+                </p>
+            </div>
+
+            <label>Newspaper Design</label>
+            <select id="template">
+                <option value="classic">Classic Newspaper</option>
+                <option value="modern">Modern Editorial</option>
+                <option value="bold">Bold Newspaper</option>
+            </select>
+
+            <button id="generateBtn" class="generate-btn">
+                Generate Newspaper
+            </button>
+
+        </section>
+
+        <section class="preview-section">
+
+            <div class="preview-header">
+                <div>
+                    <h2>Live Preview</h2>
+                    <p>Your newspaper will appear here.</p>
+                </div>
+
+                <span class="preview-status">LIVE</span>
+            </div>
+
+            <div class="newspaper" id="newspaper">
+
+                <div id="topImages" class="image-slot"></div>
+
+                <div class="paper-top">
+                    <span id="previewAuthor">BY AUTHOR NAME</span>
+                    <span id="previewCategory">GENERAL NEWS</span>
+                    <span id="previewDate">PUBLICATION DATE</span>
+                </div>
+
+                <div id="aboveNameImages" class="image-slot"></div>
+
+                <h1 id="previewName">YOUR NEWSPAPER</h1>
+
+                <div id="belowNameImages" class="image-slot"></div>
+
+                <div id="contentLayout">
+
+                    <section id="headlineBlock">
+                        <div id="aboveHeadlineImages" class="image-slot"></div>
+
+                        <div class="headline-box">
+                            <h2 id="previewHeadline">
+                                Your Headline Will Appear Here
+                            </h2>
+                        </div>
+
+                        <div id="belowHeadlineImages" class="image-slot"></div>
+                    </section>
+
+                    <section id="subheadlineBlock">
+                        <h3 id="previewSubheadline">
+                            Your subheadline will appear here.
+                        </h3>
+
+                        <div id="belowSubheadlineImages" class="image-slot"></div>
+                    </section>
+
+                    <section id="articleBlock">
+                        <div id="beforeArticleImages" class="image-slot"></div>
+
+                        <div class="article-columns" id="previewArticle">
+                            <p>Your article content will appear here.</p>
+                        </div>
+
+                        <div id="afterArticleImages" class="image-slot"></div>
+                    </section>
+
+                </div>
+
+                <div class="paper-footer">
+                    PRESSCRAFT NEWSPAPER STUDIO
+                </div>
+
+            </div>
+
+            <div class="download-buttons">
+                <button id="downloadPNG">Download PNG</button>
+                <button id="downloadPDF">Download PDF</button>
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
